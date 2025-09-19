@@ -164,6 +164,16 @@ Schemas.UsersProfile = new SimpleSchema({
     type: Number,
     label: 'TEMP no. comments field',
     optional: true
+  },
+  isProfilePrivate: {
+    type: Boolean,
+    label: 'isProfilePrivate',
+    defaultValue: true,
+  },
+  isProfilePublic: {
+    type: Boolean,
+    label: 'isProfilePublic',
+    defaultValue: false,
   }
 });
 
