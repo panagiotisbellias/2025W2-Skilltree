@@ -165,16 +165,11 @@ Schemas.UsersProfile = new SimpleSchema({
     label: 'TEMP no. comments field',
     optional: true
   },
-  isProfilePrivate: {
+  isPublic: {
     type: Boolean,
-    label: 'isProfilePrivate',
+    label: 'isPublic',
     defaultValue: true,
   },
-  isProfilePublic: {
-    type: Boolean,
-    label: 'isProfilePublic',
-    defaultValue: false,
-  }
 });
 
 // Define the schema for UsersServices
